@@ -5,7 +5,6 @@ Reference implementation and reproduction code for:
 > **Adaptive Candidate Restriction for Scalable Random-Forest Bayesian Optimisation:
 > Matched Accuracy at a Fraction of the Acquisition Cost**
 > Irfan Khan, Saqib Alam, Ramesh Kumar Ayyasamy, Miao Zhang.
-> Submitted to *Computer Modeling in Engineering & Sciences* (CMES).
 
 ---
 
@@ -236,11 +235,10 @@ anything — every table in the manuscript traces to a file here.
 ## Citation
 
 ```bibtex
-@article{khan2026candidate,
+@misc{khan2026candidate,
   author  = {Khan, Irfan and Alam, Saqib and Ayyasamy, Ramesh Kumar and Zhang, Miao},
   title   = {Adaptive Candidate Restriction for Scalable Random-Forest Bayesian
              Optimisation: Matched Accuracy at a Fraction of the Acquisition Cost},
-  journal = {Computer Modeling in Engineering \& Sciences},
   year    = {2026},
   note    = {Submitted}
 }
